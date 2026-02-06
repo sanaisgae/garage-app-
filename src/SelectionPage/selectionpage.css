@@ -1,0 +1,571 @@
+.finish-page {
+  width: 100vw;
+  min-height: 100vh;
+  background-color: #d0d0d0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  position: relative;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.finish-border-frame {
+  width: 100%;
+  max-width: var(--max-content-width);
+  min-height: 80vh;
+  background-color: #d0d0d0;
+  border: 6px solid #000;
+  overflow: hidden;
+  box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.15);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto auto auto;
+  border-radius: 8px;
+  padding: var(--page-padding);
+  box-sizing: border-box;
+}
+
+.finish-header {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  padding: 24px 40px;
+  border-radius: 2px 2px 0 0;
+}
+
+.finish-title {
+  font-size: 48px;
+}
+
+.checkered-flag {
+  width: 70px;
+  height: 56px;
+  background-size: 16px 16px;
+}
+
+.car-display-section {
+  grid-column: 1;
+  grid-row: 2;
+  padding: 40px;
+  border-right: 3px solid #000;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.car-display-box {
+  height: auto;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.congrats-text,
+.give-name-text {
+  font-size: 18px;
+}
+
+.car-name-text {
+  font-size: 28px;
+}
+
+.named-car-image {
+  max-width: 200px;
+  max-height: 120px;
+}
+
+.checkered-divider {
+  grid-column: 1 / -1;
+  grid-row: 3;
+  height: 50px;
+  background-size: 24px 24px;
+}
+
+.speed-section {
+  grid-column: 2;
+  grid-row: 2;
+  padding: 40px;
+  border-left: 3px solid #000;
+  justify-content: center;
+  gap: 24px;
+}
+
+.speedometer {
+  width: 220px;
+  height: 220px;
+}
+
+.speed-label {
+  font-size: 18px;
+}
+
+.speed-value {
+  font-size: 22px;
+}
+
+.pedals-section {
+  grid-column: 1 / -1;
+  grid-row: 4;
+  padding: 30px 40px 50px;
+  justify-content: center;
+}
+
+.pedal {
+  width: 48px;
+  height: 72px;
+}
+
+.pedal-3 {
+  width: 54px;
+  height: 76px;
+}
+
+.gas-pedal:hover {
+  transform: translateY(-3px);
+}
+
+.back-link {
+  top: 30px;
+  left: 40px;
+}
+
+.back-btn {
+  padding: 12px 24px;
+  font-size: 18px;
+}
+
+/* Finish Header */
+.finish-header {
+  background: linear-gradient(135deg, #444 0%, #666 100%);
+  padding: 24px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  position: relative;
+}
+
+.finish-title {
+  color: #fff;
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  margin: 0;
+  text-align: center;
+  flex: 1;
+  font-family: Arial, sans-serif;
+}
+
+.checkered-flag {
+  width: 50px;
+  height: 40px;
+  background-image:
+    linear-gradient(45deg, #000 25%, transparent 25%),
+    linear-gradient(-45deg, #000 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #000 75%),
+    linear-gradient(-45deg, transparent 75%, #000 75%);
+  background-size: 12px 12px;
+  background-position: 0 0, 0 6px, 6px -6px, -6px 0;
+  border: 2px solid #000;
+  flex-shrink: 0;
+}
+
+/* Car Display Section */
+.car-display-section {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.car-display-box {
+  background-color: #fff;
+  border: 3px solid #000;
+  padding: 15px;
+  text-align: center;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.selected-car-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.congrats-text-box {
+  background-color: #fff;
+  border: 3px solid #000;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.congrats-text {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  line-height: 1.5;
+  color: #000; /* ensure high contrast on mobile */
+}
+
+/* Name input (shown when speed reaches 120) */
+.name-input-box {
+  background-color: #fff;
+  border: 3px solid #000;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.give-name-text {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: Arial, sans-serif;
+}
+
+.name-input {
+  border: 2px solid #000;
+  padding: 8px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+.name-input:focus {
+  outline: none;
+  background-color: #fff;
+}
+
+.save-name-btn {
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  background-color: #333;
+  color: #fff;
+  border: 2px solid #000;
+  cursor: pointer;
+  font-family: Arial, sans-serif;
+}
+
+.save-name-btn:hover {
+  background-color: #555;
+}
+
+.save-name-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
+/* Car + name display (shown when speed 120 and name saved) */
+.car-name-display {
+  background-color: #fff;
+  border: 3px solid #000;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.your-car-label {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: Arial, sans-serif;
+  letter-spacing: 1px;
+}
+
+.car-name-text {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 900;
+  font-family: Arial, sans-serif;
+}
+
+.named-car-image {
+  max-width: clamp(120px, 40vw, 240px);
+  height: auto;
+  object-fit: contain;
+}
+
+/* Checkered Divider */
+.checkered-divider {
+  width: 100%;
+  height: 40px;
+  background-image:
+    linear-gradient(45deg, #000 25%, transparent 25%),
+    linear-gradient(-45deg, #000 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #000 75%),
+    linear-gradient(-45deg, transparent 75%, #000 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+  background-color: #fff;
+}
+
+/* Speed Section */
+.speed-section {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  background-color: #d0d0d0;
+}
+
+.speedometer {
+  width: 140px;
+  height: 140px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.speedometer-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.speedometer-mask {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 58%;
+  height: 58%;
+  margin-left: -29%;
+  margin-top: -29%;
+  background: #fff;
+  border-radius: 50%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.speedometer-needle {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 4px;
+  height: 38%;
+  margin-left: -2px;
+  margin-top: -38%;
+  background: linear-gradient(to top, #c41e3a 0%, #c41e3a 85%, #8b0000 100%);
+  border-radius: 2px;
+  transform-origin: center bottom;
+  transform: rotate(-120deg);
+  transition: transform 0.15s ease-out;
+  pointer-events: none;
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.3);
+  z-index: 2;
+}
+
+.speed-label {
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.speed-value {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Pedals Section */
+.pedals-section {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  background-color: #d0d0d0;
+}
+
+.pedal {
+  width: 35px;
+  height: 55px;
+  background: linear-gradient(135deg, #444 0%, #666 100%);
+  border: 2px solid #000;
+  border-radius: 4px;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.pedal::before {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 4px;
+  background-color: #888;
+  top: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+
+.pedal::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 50%;
+  background: repeating-linear-gradient(
+    90deg,
+    transparent,
+    transparent 3px,
+    rgba(255,255,255,0.2) 3px,
+    rgba(255,255,255,0.2) 6px
+  );
+}
+
+.pedal-1::before {
+  width: 20px;
+  height: 8px;
+  border-radius: 4px;
+}
+
+.pedal-2::before {
+  width: 20px;
+  height: 8px;
+  border-radius: 4px;
+}
+
+.pedal-3 {
+  width: 40px;
+}
+
+.pedal-3::before {
+  width: 25px;
+  height: 10px;
+  border-radius: 5px;
+}
+
+.gas-pedal {
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.gas-pedal:hover {
+  transform: translateY(-2px);
+}
+
+.gas-pedal:active {
+  transform: translateY(2px);
+}
+
+.back-link {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  text-decoration: none;
+}
+
+.back-btn {
+  padding: 8px 16px;
+  font-size: 14px;
+  background-color: #f0f0f0;
+  border: 2px solid #000;
+  cursor: pointer;
+  font-family: Arial, sans-serif;
+}
+
+.back-btn:hover {
+  background-color: #e0e0e0;
+}
+
+@media (max-width: 800px) {
+  .finish-border-frame {
+    display: block;
+    width: min(420px, 96%);
+    max-width: 420px;
+    padding: 12px;
+    min-height: auto;
+    overflow: visible;
+    margin: 12px auto;
+  }
+  .finish-header {
+    padding: 12px;
+    gap: 12px;
+  }
+  .checkered-flag {
+    width: 36px;
+    height: 28px;
+    background-size: 10px 10px;
+    border-width: 1px;
+  }
+  .finish-title {
+    font-size: clamp(18px, 6vw, 28px);
+  }
+  .car-display-section, .speed-section, .pedals-section {
+    padding: 12px;
+    border: none;
+  }
+  .car-display-section { order: 1; }
+  .speed-section { order: 2; margin-top: 6px; display: flex; align-items: center; justify-content: center; }
+  .pedals-section { order: 3; }
+  .car-display-box {
+    height: auto;
+    padding: 12px;
+  }
+  .selected-car-image, .named-car-image {
+    width: min(320px, 86%);
+    height: auto;
+    max-width: 100%;
+  }
+  .speedometer {
+    width: clamp(120px, 34vw, 180px);
+    height: auto;
+    margin: 0 auto;
+    display: block;
+  }
+  .speedometer-img {
+    width: 100%;
+    height: auto;
+  }
+  .pedals-section {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding-bottom: 18px;
+  }
+  .pedal {
+    width: clamp(40px, 14vw, 64px);
+    height: clamp(60px, 18vw, 100px);
+  }
+  .pedal-3 {
+    width: clamp(50px, 16vw, 80px);
+    height: clamp(70px, 20vw, 110px);
+  }
+  .back-link {
+    position: static;
+    margin: 12px 16px;
+    display: flex;
+    justify-content: flex-start;
+    width: calc(100% - 32px);
+  }
+  .back-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+  }
+  .save-name-btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
